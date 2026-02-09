@@ -3,7 +3,7 @@
 Senior Software Engineer & Solution Architect based in Freiburg, Germany.  
 I build reliable, scalable backend systems and help teams ship with confidence.
 
-- 🔧 **Backend & Platforms:** Java, PHP, JavaScript/Node.js, Spring, Laravel, Angular, Ruby, Magento  
+- 🔧 **Backend & Platforms:** Java, PHP, JavaScript/Node.js  
 - 🏗 **Architecture & Delivery:** system design, roadmapping, incident & release management, CI/CD, test automation  
 - 🧩 **Leadership:** mentoring engineers, aligning tech with business, improving processes across teams  
 - ☁️ **Cloud & Ops:** experience with Alibaba Cloud, observability (logging, metrics, tracing), high‑traffic systems  
@@ -26,7 +26,11 @@ Over the past 10+ years I’ve:
 - Improving reliability and observability of complex backend systems  
 - Standardizing engineering processes (branching strategies, testing, release flows)  
 - Helping teams grow through better documentation, architecture diagrams, and mentorship  
-- Designing safe, incremental legacy‑to‑modern migration paths  
+- Designing safe, incremental legacy‑to‑modern migration pathways  
+- Maintaining a SaaS platform serving **1M+ users and 11K+ customers**, ensuring smooth day‑to‑day operations  
+- Leading and working closely with DevOps on reliability, scalability, and future platform plans  
+- Working directly with the **CTO** to drive the technical roadmap and long‑term architecture for the organization  
+- Contributing to **open‑source systems**, sharing tools, ideas, and improvements with the community  
 
 ### Find me around the web
 
