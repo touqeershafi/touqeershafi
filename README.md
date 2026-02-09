@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Muhammad Touqeer 👋
 
-<!--
-**touqeershafi/touqeershafi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer & Solution Architect based in Freiburg, Germany.  
+I build reliable, scalable backend systems and help teams ship with confidence.
 
-Here are some ideas to get you started:
+- 🔧 **Backend & Platforms:** Java, PHP, JavaScript/Node.js, Spring, Laravel, Angular, Ruby, Magento  
+- 🏗 **Architecture & Delivery:** system design, roadmapping, incident & release management, CI/CD, test automation  
+- 🧩 **Leadership:** mentoring engineers, aligning tech with business, improving processes across teams  
+- ☁️ **Cloud & Ops:** experience with Alibaba Cloud, observability (logging, metrics, tracing), high‑traffic systems  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+One of my core strengths is **modernizing legacy systems**. I can help you:
+- Build a **strategy**, **prototype**, and **migration pathway** for your legacy platforms.  
+- Design migrations that **minimize business interruptions** and reduce risk.  
+
+Because the hardest problem in software development often isn’t building something new —  
+it’s **migrating legacy systems to modern architectures without disrupting the business**.
+
+Over the past 10+ years I’ve:
+- Led cross‑functional teams (backend, QA, mobile, DevOps) to deliver end‑to‑end products.  
+- Reduced technical debt and stabilized large legacy codebases.  
+- Designed and implemented incident management, release processes, and QA strategies.  
+- Worked across Europe and Asia with stakeholders from Product, Business, and Operations.
+
+### What I’m focusing on now
+
+- Improving reliability and observability of complex backend systems  
+- Standardizing engineering processes (branching strategies, testing, release flows)  
+- Helping teams grow through better documentation, architecture diagrams, and mentorship  
+- Designing safe, incremental legacy‑to‑modern migration paths  
+
+### Find me around the web
+
+- LinkedIn: [linkedin.com/in/touqeershafi](https://www.linkedin.com/in/touqeershafi)  
+- GitHub: [github.com/touqeershafi](https://github.com/touqeershafi)
+
+If you’re working on challenging backend, platform, or legacy migration problems, I’m always happy to connect.
